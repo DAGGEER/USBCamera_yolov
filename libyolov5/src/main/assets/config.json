@@ -1,0 +1,22 @@
+{
+  "obj_class_num": 80,
+
+  "input_size": 640,
+
+  "input_scale": 0.003918800503015518,
+  "input_zero_point": -128,
+
+  "output_scale01": 0.09665156155824661,
+  "output_scale02": 0.08413460105657578,
+  "output_scale03": 0.08453699946403503,
+  "output_zero_point01": 72,
+  "output_zero_point02": 60,
+  "output_zero_point03": 58,
+
+  "nms_thresh": 0.2,
+  "box_thresh": 0.5,
+
+  "preview_width": 640,
+  "preview_height": 480,
+  "format": "YUV420P"
+}

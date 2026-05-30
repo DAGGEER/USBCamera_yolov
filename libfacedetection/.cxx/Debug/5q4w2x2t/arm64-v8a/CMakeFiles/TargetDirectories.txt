@@ -1,0 +1,4 @@
+E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a/CMakeFiles/mtknp7_fd.dir
+E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a/CMakeFiles/mtknp7_pose.dir
+E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a/CMakeFiles/edit_cache.dir
+E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a/CMakeFiles/rebuild_cache.dir

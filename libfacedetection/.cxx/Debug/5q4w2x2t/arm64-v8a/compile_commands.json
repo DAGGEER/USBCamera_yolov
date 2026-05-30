@@ -1,0 +1,22 @@
+[
+{
+  "directory": "E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a",
+  "command": "D:\\PROGRA~1\\Android\\SDK\\ndk\\270~1.120\\TOOLCH~1\\llvm\\prebuilt\\WINDOW~1\\bin\\CLANG_~1.EXE --target=aarch64-none-linux-android26 --sysroot=\"D:/Program Files/Android/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dmtknp7_fd_EXPORTS -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp/rga -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fexceptions -stdlib=libc++ -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles\\mtknp7_fd.dir\\src\\main\\cpp\\native-lib.cc.o -c E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\native-lib.cc",
+  "file": "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\native-lib.cc"
+},
+{
+  "directory": "E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a",
+  "command": "D:\\PROGRA~1\\Android\\SDK\\ndk\\270~1.120\\TOOLCH~1\\llvm\\prebuilt\\WINDOW~1\\bin\\CLANG_~1.EXE --target=aarch64-none-linux-android26 --sysroot=\"D:/Program Files/Android/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dmtknp7_fd_EXPORTS -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp/rga -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fexceptions -stdlib=libc++ -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles\\mtknp7_fd.dir\\src\\main\\cpp\\face_post_process.cc.o -c E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\face_post_process.cc",
+  "file": "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\face_post_process.cc"
+},
+{
+  "directory": "E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a",
+  "command": "D:\\PROGRA~1\\Android\\SDK\\ndk\\270~1.120\\TOOLCH~1\\llvm\\prebuilt\\WINDOW~1\\bin\\CLANG_~1.EXE --target=aarch64-none-linux-android26 --sysroot=\"D:/Program Files/Android/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dmtknp7_pose_EXPORTS -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp/rga -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fexceptions -stdlib=libc++ -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles\\mtknp7_pose.dir\\src\\main\\cpp\\native-lib-pose.cc.o -c E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\native-lib-pose.cc",
+  "file": "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\native-lib-pose.cc"
+},
+{
+  "directory": "E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a",
+  "command": "D:\\PROGRA~1\\Android\\SDK\\ndk\\270~1.120\\TOOLCH~1\\llvm\\prebuilt\\WINDOW~1\\bin\\CLANG_~1.EXE --target=aarch64-none-linux-android26 --sysroot=\"D:/Program Files/Android/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dmtknp7_pose_EXPORTS -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp -IE:/openclaw/android/USBCamera_yolov/libfacedetection/src/main/cpp/rga -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fexceptions -stdlib=libc++ -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles\\mtknp7_pose.dir\\src\\main\\cpp\\pose_post_process.cc.o -c E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\pose_post_process.cc",
+  "file": "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\src\\main\\cpp\\pose_post_process.cc"
+}
+]

@@ -1,0 +1,33 @@
+{
+  "buildFiles": [
+    "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "D:\\Program Files\\Android\\SDK\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\.cxx\\Debug\\5q4w2x2t\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "D:\\Program Files\\Android\\SDK\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\.cxx\\Debug\\5q4w2x2t\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "mtknp7_fd::@6890427a1f51a3e7e1df": {
+      "artifactName": "mtknp7_fd",
+      "abi": "arm64-v8a",
+      "output": "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\build\\intermediates\\cxx\\Debug\\5q4w2x2t\\obj\\arm64-v8a\\libmtknp7_fd.so",
+      "runtimeFiles": []
+    },
+    "mtknp7_pose::@6890427a1f51a3e7e1df": {
+      "artifactName": "mtknp7_pose",
+      "abi": "arm64-v8a",
+      "output": "E:\\openclaw\\android\\USBCamera_yolov\\libfacedetection\\build\\intermediates\\cxx\\Debug\\5q4w2x2t\\obj\\arm64-v8a\\libmtknp7_pose.so",
+      "runtimeFiles": []
+    }
+  }
+}

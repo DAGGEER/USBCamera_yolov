@@ -1,0 +1,69 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "mtk_facedetection",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "mtknp7_fd::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mtknp7_fd-Debug-6c39cd1447784b0d3150.json",
+					"name" : "mtknp7_fd",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mtknp7_pose::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mtknp7_pose-Debug-822d405019055a0a4d08.json",
+					"name" : "mtknp7_pose",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/openclaw/android/USBCamera_yolov/libfacedetection/.cxx/Debug/5q4w2x2t/arm64-v8a",
+		"source" : "E:/openclaw/android/USBCamera_yolov/libfacedetection"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

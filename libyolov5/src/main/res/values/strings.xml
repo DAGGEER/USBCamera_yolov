@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">libyolov5</string>
+    <string name="app_title"> YOLO Demo</string>
+    <string name="powered_by_agenew">Powered by Agenew.</string>
+    <string name="title_activity_start">YOLO Demo</string>
+    <string name="buttonCamera">YOLO Camera Demo</string>
+    <string name="buttonImage">YOLO Image Demo</string>
+</resources>
